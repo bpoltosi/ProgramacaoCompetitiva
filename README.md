@@ -24,29 +24,6 @@ Os exercícios são agrupados por plataforma e/ou linguagem, de modo que cada so
 
 > A estrutura pode evoluir à medida que novas plataformas, linguagens e tópicos forem incorporados.
 
-## Como executar
-
-### Python
-
-É necessário ter Python 3 instalado. No terminal, execute o arquivo desejado:
-
-```bash
-python caminho/do/arquivo.py
-```
-
-Em alguns sistemas, o comando pode ser `python3`.
-
-### C
-
-É necessário ter um compilador C, como GCC ou Clang. Para compilar e executar um arquivo independente:
-
-```bash
-gcc caminho/do/arquivo.c -o programa
-./programa
-```
-
-No Windows, execute `programa.exe` após a compilação. Alguns desafios podem exigir o formato de função ou a estrutura de entrada/saída específica da plataforma, em vez de um programa independente.
-
 ## Tópicos praticados
 
 - Lógica de programação e decomposição de problemas;
