@@ -1,25 +1,65 @@
-# LeetCodes
+# Programação Competitiva
 
-Repositório de exercícios de algoritmos e estruturas de dados resolvidos ou em estudo a partir de desafios do **LeetCode**, implementados em C.
+Repositório dedicado à prática de **lógica de programação, algoritmos e estruturas de dados** por meio da resolução de problemas de plataformas de programação. As soluções são desenvolvidas durante os estudos e podem estar em diferentes estágios de implementação.
 
-## Exercícios presentes
+O objetivo é construir uma base sólida de resolução de problemas, registrar a evolução dos estudos e manter um portfólio prático com exercícios em diferentes linguagens.
 
-| Arquivo | Problema |
-|---|---|
-| `01-TwoSum.c` | Two Sum |
-| `02-PalindromeNumber.c` | Palindrome Number |
-| `03-RomanToInteger.c` | Roman to Integer |
-| `04-MergedSortedArray.c` | Merge Sorted Array |
-| `05-ValidParentheses.c` | Valid Parentheses |
+## Plataformas
 
-## Objetivo
+- **[BeeCrowd](https://www.beecrowd.com.br/)** — problemas de lógica e programação, incluindo exercícios introdutórios.
+- **[LeetCode](https://leetcode.com/)** — desafios de algoritmos e estruturas de dados.
 
-Praticar decomposição de problemas, implementação de algoritmos, manipulação de arrays e strings, análise de casos-limite e complexidade de tempo e espaço.
+Novas plataformas e conjuntos de exercícios poderão ser adicionados conforme o avanço dos estudos.
 
-## Como utilizar
+## Linguagens
 
-Os arquivos seguem o formato de funções esperado pela plataforma LeetCode em vários desafios. Eles não necessariamente contêm um programa `main()` independente. Para testar localmente, crie um harness de testes compatível com a assinatura de cada problema ou submeta a função diretamente à plataforma.
+- **C** — prática de fundamentos, estruturas de dados, manipulação de memória e implementação de algoritmos.
+- **Python** — prática de lógica, estruturas nativas, funções e resolução expressiva de problemas.
 
-## Status
+A linguagem utilizada em cada solução está indicada pelo próprio arquivo e/ou pela organização das pastas.
 
-Coleção de exercícios em evolução. A presença de um arquivo não significa que a solução esteja concluída ou validada; confira o código de cada desafio.
+## Organização
+
+Os exercícios são agrupados por plataforma e/ou linguagem, de modo que cada solução possa ser localizada e consultada com facilidade. Os nomes dos arquivos procuram identificar o número ou título do problema correspondente.
+
+> A estrutura pode evoluir à medida que novas plataformas, linguagens e tópicos forem incorporados.
+
+## Como executar
+
+### Python
+
+É necessário ter Python 3 instalado. No terminal, execute o arquivo desejado:
+
+```bash
+python caminho/do/arquivo.py
+```
+
+Em alguns sistemas, o comando pode ser `python3`.
+
+### C
+
+É necessário ter um compilador C, como GCC ou Clang. Para compilar e executar um arquivo independente:
+
+```bash
+gcc caminho/do/arquivo.c -o programa
+./programa
+```
+
+No Windows, execute `programa.exe` após a compilação. Alguns desafios podem exigir o formato de função ou a estrutura de entrada/saída específica da plataforma, em vez de um programa independente.
+
+## Tópicos praticados
+
+- Lógica de programação e decomposição de problemas;
+- Condicionais, laços de repetição e funções;
+- Vetores, matrizes, strings e estruturas de dados;
+- Ordenação, busca e manipulação de coleções;
+- Análise de casos-limite;
+- Noções de complexidade de tempo e espaço.
+
+## Progresso
+
+Este repositório está em desenvolvimento contínuo. As soluções representam meu processo de aprendizagem: podem ser revisadas, otimizadas ou complementadas com testes e explicações. A presença de um exercício não significa, por si só, que ele esteja finalizado ou validado em todos os casos.
+
+---
+
+**Autor:** [bpoltosi](https://github.com/bpoltosi)
